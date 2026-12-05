@@ -1,0 +1,46 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private datasets and images
+data/
+datasets/
+calibration_dataset/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Model weights and artifacts
+*.joblib
+*.pkl
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+*.safetensors
+
+# Local research outputs
+benchmark_outputs/
+outputs/
+checkpoints/
+runs/
+logs/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
